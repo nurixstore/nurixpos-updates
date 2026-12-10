@@ -1,0 +1,7 @@
+{
+  "version": "0.1.1",
+  "build": 2,
+  "apk_url": "https://github.com/nurixstore/nurixpos-updates/releases/download/mobile-v0.1.1/NurixSmartPOS-0.1.1.apk",
+  "notes": "Update test",
+  "sha256": "b534ae6c191a938061811d083dfc03fd7067b822f565753d910842653e2254e6"
+}
